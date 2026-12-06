@@ -1,0 +1,9 @@
+pair,points_TSid_ge9_mathematica_grid,points_TSid_ge9_continuous,allowed_points_ge9_grid,allowed_points_ge9_continuous,median_TSid_ratio_grid_over_cont
+dual_M1-1e16_M2-5e17.csv,45,45,12,12,1.0033873510826825
+dual_M1-1e16_M2-1e17.csv,133,133,28,28,1.0084403492624434
+dual_M1-1e16_M2-5e16.csv,150,149,20,20,1.013719482008737
+dual_M1-1e16_M2-1.25e16.csv,184,101,8,0,268.2177922769042
+dual_M1-1e16_M2-8e15.csv,217,152,17,1,26.522517101778018
+dual_M1-1e16_M2-5e15.csv,256,230,19,8,1.4202667250953946
+dual_M1-1e16_M2-1e15.csv,332,332,12,12,1.0038675506444694
+dual_M1-1e17_M2-1e15.csv,202,202,21,21,1.0001874151572367
