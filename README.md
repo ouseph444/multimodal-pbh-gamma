@@ -62,11 +62,7 @@ This repository contains everything needed to reproduce the figures and the nume
 <details open>
 <summary><b>Power spectrum, abundance and GWs (Fig. 1)</b></summary>
 
-$$
-\mathcal{P}_R(k) = P_0\ln^2\!\left(\frac{k}{k_f}\right) + \sum_{i=1,2}\frac{A_i}{\sqrt{2\pi}\,\sigma_0}\exp\!\left[-\frac{\ln^2(k/k_{pi})}{2\sigma_0^2}\right],
-\qquad
-\sigma^2(M)\simeq\frac{16}{81}\,\mathcal{P}_R\big(k(M)\big)
-$$
+$$\mathcal{P}_R(k) = P_0\ln^2\!\left(\frac{k}{k_f}\right) + \sum_{i=1,2}\frac{A_i}{\sqrt{2\pi}\,\sigma_0}\exp\!\left[-\frac{\ln^2(k/k_{pi})}{2\sigma_0^2}\right],\qquad\sigma^2(M)\simeq\frac{16}{81}\,\mathcal{P}_R\big(k(M)\big)$$
 
 The PBH mass fraction $\beta(M)$ follows from Press–Schechter with $\delta_c=0.414$, and the induced GW spectrum $\Omega_{\rm GW}h^2$ is computed from the second-order kernel. The GW frequency is $f_{\rm GW}=ck/2\pi \simeq 1~\mathrm{Hz}\,(M/10^{16}\,\mathrm{g})^{-1/2}$.
 
