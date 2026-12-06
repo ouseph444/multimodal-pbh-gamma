@@ -397,13 +397,14 @@ For a quick look at `validation.ipynb`, set `N_TOYS_H1 = 2000` and `N_TOYS_H0 = 
 If you use this code or data, please cite:
 
 ```bibtex
-@article{Ouseph:2026multimodal,
-  author  = {Ouseph, C. J. and Busoni, Giorgio and Gargalionis, John and Kang, Sin Kyu and Williams, Anthony G.},
-  title   = {Distinguishing Multi-Modal Primordial Black Hole Populations with Future Gamma-Ray Observations},
-  year    = {2026},
-  note    = {Manuscript DARK-D-26-01767},
-  eprint  = {XXXX.XXXXX},
-  archivePrefix = {arXiv}
+@article{Ouseph:2025ygv,
+    author = "Ouseph, C. J. and Busoni, Giorgio and Gargalionis, John and Kang, Sin Kyu and Williams, Anthony G.",
+    title = "{Probing Double-Peaked Gamma-Ray Spectra from Primordial Black Holes with Next-Generation Gamma-Ray Experiments}",
+    eprint = "2507.16244",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    month = "7",
+    year = "2025"
 }
 ```
 
